@@ -21,6 +21,7 @@ Free practical CV guides and downloadable checklists for experienced professiona
 | [Candidate review checklist](https://cvpress.app/resources/candidate-review-checklist) | Free checklist for discussing experience, evidence and missing information; [download PDF](https://cvpress.app/resources/candidate-review-checklist/download.pdf). |
 | [25-minute evidence-first CV workshop](https://cvpress.app/journal/25-minute-evidence-first-cv-workshop) | A structured teaching activity that starts with professional evidence. |
 | [Consistent structure, individual evidence](https://cvpress.app/journal/consistent-structure-individual-evidence) | Discussion of a consistent CV structure while preserving each person's experience. |
+| [Public CV sharing review worksheet](public-cv-sharing-checklist.md) | A practical privacy and recipient-view checklist before sharing any public CV link. |
 
 The two PDFs can be downloaded without an account. Please link to the original resource pages so readers receive the current versions. This collection does not grant additional reproduction rights or imply endorsement by a university, employer or professional body.
 
