@@ -22,6 +22,7 @@ Free practical CV guides and downloadable checklists for experienced professiona
 | [25-minute evidence-first CV workshop](https://cvpress.app/journal/25-minute-evidence-first-cv-workshop) | A structured teaching activity that starts with professional evidence. |
 | [Consistent structure, individual evidence](https://cvpress.app/journal/consistent-structure-individual-evidence) | Discussion of a consistent CV structure while preserving each person's experience. |
 | [Public CV sharing review worksheet](public-cv-sharing-checklist.md) | A practical privacy and recipient-view checklist before sharing any public CV link. |
+| [Technical skills on a developer CV](technical-skills-on-a-developer-cv.pdf) | One-page printable worksheet: group skills, connect them to honest evidence, and check the exported document. [Source guide](https://cvpress.app/guides/technical-skills-on-a-cv/). |
 
 The two PDFs can be downloaded without an account. Please link to the original resource pages so readers receive the current versions. This collection does not grant additional reproduction rights or imply endorsement by a university, employer or professional body.
 
