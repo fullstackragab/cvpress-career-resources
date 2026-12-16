@@ -24,7 +24,21 @@ Free practical CV guides and downloadable checklists for experienced professiona
 | [Public CV sharing review worksheet](public-cv-sharing-checklist.md) | A practical privacy and recipient-view checklist before sharing any public CV link. |
 | [Technical skills on a developer CV](technical-skills-on-a-developer-cv.pdf) | One-page printable worksheet: group skills, connect them to honest evidence, and check the exported document. [Source guide](https://cvpress.app/guides/technical-skills-on-a-cv/). |
 
-The two PDFs can be downloaded without an account. Please link to the original resource pages so readers receive the current versions. This collection does not grant additional reproduction rights or imply endorsement by a university, employer or professional body.
+The linked resource PDFs can be downloaded without an account. Please link to the original resource pages so readers receive the current versions. This collection does not grant additional reproduction rights or imply endorsement by a university, employer or professional body.
+
+## Free interactive CV tools
+
+Use these browser-based exercises in a career coaching session or before submitting an application. They do not require an account, and the tool pages state that pasted text remains in the browser. The separate CV builder has its own account and plan limits.
+
+| Exercise | Suggested use |
+| --- | --- |
+| [CV section checker](https://cvpress.app/tools/section-checker/) | Identify missing or unusually named sections before reviewing individual bullet points. |
+| [Achievement bullet builder](https://cvpress.app/tools/bullet-point-builder/) | Turn a real responsibility into an action and outcome. Leave optional figures blank if you cannot substantiate them. |
+| [CV keyword checker](https://cvpress.app/tools/keyword-checker/) | Compare your CV with a vacancy; add only skills and terms you can honestly demonstrate. |
+| [CV checklist](https://cvpress.app/tools/cv-checklist/) | Review content, layout and the final exported file before applying. |
+| [CV length checker](https://cvpress.app/tools/length-checker/) | Consider the conventions for your experience and destination, without treating them as mandatory limits. |
+
+For a short coaching exercise, start with one fictional CV, identify a missing section, rewrite one duty using evidence, then check the result against a fictional vacancy. The tools are aids for discussion, not hiring predictions or assessments of candidate suitability. Browse the [complete free tools collection](https://cvpress.app/tools/) for additional exercises.
 
 ## About CVPress
 
@@ -32,5 +46,5 @@ The two PDFs can be downloaded without an account. Please link to the original r
 
 This is an official product resource collection, not an independent review or ranking. No resource promises a job, interview or universal compatibility with every recruitment system.
 
-Links checked on 13 December 2026. Browse all [CV guides](https://cvpress.app/guides/), [free resources](https://cvpress.app/resources) and the [Career Journal](https://cvpress.app/journal).
+Original guide links checked on 13 December 2026; the free interactive tool pages reviewed on 16 December 2026. Browse all [CV guides](https://cvpress.app/guides/), [free resources](https://cvpress.app/resources) and the [Career Journal](https://cvpress.app/journal).
 
