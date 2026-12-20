@@ -40,6 +40,12 @@ Use these browser-based exercises in a career coaching session or before submitt
 
 For a short coaching exercise, start with one fictional CV, identify a missing section, rewrite one duty using evidence, then check the result against a fictional vacancy. The tools are aids for discussion, not hiring predictions or assessments of candidate suitability. Browse the [complete free tools collection](https://cvpress.app/tools/) for additional exercises.
 
+## A short route from first draft to application
+
+For someone starting with a blank page, use the [step-by-step CV writing guide](https://cvpress.app/guides/how-to-write-a-cv/?utm_source=github&utm_medium=referral&utm_campaign=career_resources&utm_content=first_draft). When editing a long draft, the [CV word counter](https://cvpress.app/tools/word-counter/?utm_source=github&utm_medium=referral&utm_campaign=career_resources&utm_content=word_counter) can help identify places to tighten wording. It is not a page-count or hiring score. Check the exported document separately.
+
+For a discussion of why the document should serve the evidence, see the [founder interview in Candidate Assessment Guide](https://candidateassessmentguide.com/the-cv-is-only-a-container-abdelfattah-ragab-on-building-cvpress-around-the-finished-page), updated 17 December 2026. It covers truthful tailoring, PDF readability, independent cover letters and the limits of AI assistance. This is an interview with CVPress's founder, not an independent product endorsement.
+
 ## About CVPress
 
 [CVPress](https://cvpress.app) is a professional CV builder for experienced professionals who value clarity, simplicity and efficiency. It supports tailored CV versions, PDF and editable Word export, and optional online CV publication through a shareable URL. Content and professional achievements come first.
